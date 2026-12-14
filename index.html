@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>နက္ခတ်တာရာ — တာရော့ · ဗေဒင် · မဟာဘုတ်</title>
+<meta name="description" content="တာရော့ကတ်၊ မွေးဇာတာ၊ မဟာဘုတ်၊ နေ့စဉ်ဟောစာတမ်းနှင့် ဂဏန်းဗေဒင် — offline သုံးနိုင်သော app">
+<meta name="theme-color" content="#14102e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="နက္ခတ်တာရာ">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stars"></canvas>
+<div class="nebula nebula-a"></div>
+<div class="nebula nebula-b"></div>
+
+<header id="appHeader">
+  <div class="header-inner">
+    <img src="logo.svg" alt="" class="header-logo">
+    <div>
+      <div class="header-title">နက္ခတ်တာရာ</div>
+      <div class="header-sub">တာရော့ · ဗေဒင် · မဟာဘုတ်</div>
+    </div>
+  </div>
+</header>
+
+<main id="view"></main>
+
+<nav id="tabbar">
+  <button data-view="home" class="tab active"><span class="tab-icon">🏠</span><span>ပင်မ</span></button>
+  <button data-view="tarot" class="tab"><span class="tab-icon">🃏</span><span>တာရော့</span></button>
+  <button data-view="chart" class="tab"><span class="tab-icon">🔮</span><span>ဇာတာ</span></button>
+  <button data-view="daily" class="tab"><span class="tab-icon">✨</span><span>နေ့စဉ်</span></button>
+  <button data-view="more" class="tab"><span class="tab-icon">🌙</span><span>နောက်ထပ်</span></button>
+</nav>
+
+<div id="sheetWrap" class="hidden">
+  <div id="sheetBackdrop"></div>
+  <div id="sheet"></div>
+</div>
+
+<div id="toast" class="hidden"></div>
+
+<script src="astro.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
+</body>
+</html>

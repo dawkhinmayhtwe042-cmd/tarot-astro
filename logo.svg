@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1e5c"/>
+      <stop offset="1" stop-color="#0b0820"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6e2ac"/>
+      <stop offset="1" stop-color="#c98f2e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="110" fill="url(#bg)"/>
+  <!-- stars -->
+  <g fill="#fff4d6">
+    <circle cx="92" cy="96" r="6"/><circle cx="150" cy="60" r="4"/>
+    <circle cx="428" cy="84" r="5"/><circle cx="466" cy="160" r="4"/>
+    <circle cx="70" cy="420" r="5"/><circle cx="440" cy="430" r="6"/>
+    <circle cx="110" cy="250" r="4"/><circle cx="404" cy="300" r="4"/>
+  </g>
+  <!-- tarot card -->
+  <g transform="rotate(-8 256 256)">
+    <rect x="156" y="86" width="200" height="340" rx="22" fill="#1d1547" stroke="url(#gold)" stroke-width="7"/>
+    <rect x="176" y="106" width="160" height="300" rx="14" fill="none" stroke="rgba(232,196,118,0.45)" stroke-width="3"/>
+  </g>
+  <!-- crescent moon -->
+  <path d="M310 150 A96 96 0 1 0 310 362 A76 76 0 1 1 310 150 Z" fill="url(#gold)"/>
+  <!-- star -->
+  <path d="M348 168 L360 202 L396 202 L367 223 L378 258 L348 236 L318 258 L329 223 L300 202 L336 202 Z" fill="#f6e2ac"/>
+</svg>
